@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Holiday Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>👑 Magical Holiday Quiz ✨</h1>
+
+        <!-- Welcome and signup screen -->
+        <div id="welcome-screen">
+            <h2>Welcome, Little Explorer!</h2>
+            <p>Are you ready for a magical adventure?</p>
+
+            <input type="text" id="player-name"
+                   placeholder="Enter your nickname" maxlength="24">
+
+            <button onclick="startGame()">Let's Play!</button>
+        </div>
+
+        <!-- Quiz screen -->
+        <div id="quiz-screen" hidden>
+            <h2 id="welcome-message"></h2>
+            <p id="timer">⏳ Time: 06:00</p>
+            <p id="progress"></p>
+            <p id="score">⭐ Score: 0</p>
+
+            <h2 id="question"></h2>
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+            <button id="next-button" onclick="nextQuestion()" disabled>
+                Next Question
+            </button>
+        </div>
+
+        <!-- Final results screen -->
+        <div id="result-screen" hidden>
+
+    <div id="certificate">
+
+        <h1>👑 Certificate of Achievement 👑</h1>
+
+        <div class="princess-row">
+            <span>👸🏻 🧚‍♀️</span>
+            <span>💖 🏆 💖</span>
+            <span>🧚‍♀️ 👸🏽</span>
+        </div>
+
+        <p>Proudly presented to</p>
+
+        <h2 id="certificate-name"></h2>
+
+        <p>For being an amazing Magical Quiz Champion!</p>
+
+        <h2 id="final-score"></h2>
+
+        <p>🌸 💕 🦄 💕 🌸</p>
+
+        <h3>Made with love by Bhargavi ❤️</h3>
+
+    </div>
+
+    <p>Great job! It's time for a screen break.</p>
+
+    <button onclick="window.print()">Save Certificate</button>
+    <button onclick="location.reload()">Finish</button>
+
+</div>
+
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="game.js"></script>
+
+</body>
+</html>
